@@ -39,12 +39,9 @@ server.js
 package.json
 .gitignore
 .env
-public/
-```
-index.html
-style.css
-script. J's
-```
+public/index.html
+public/style.css
+public/script.js
 routes/students.js
 models/Students.js
 ```
